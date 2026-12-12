@@ -1,9 +1,9 @@
-speakeasyVersion: 1.759.0
+speakeasyVersion: 1.814.3
 sources:
     ServiceM8 API:
         sourceNamespace: service-m-8-api
-        sourceRevisionDigest: sha256:dd2458ae902ab26a4c9a0b44715ae27687830223aa5eff88cbfe21f0792ad4f9
-        sourceBlobDigest: sha256:d16681e0d5c8b82f3def8841894185de610153f4682ebf31b7aceda07ae8809c
+        sourceRevisionDigest: sha256:21fdbd17fee1814781e3942ff3392f6659c003db9834ca3e062fbf890e2e07f6
+        sourceBlobDigest: sha256:18e088aeddcea5b376ca258f4e32135888ebaba38fc324280318e3ee932ad7eb
         tags:
             - latest
             - 1.0.0
@@ -25,10 +25,10 @@ targets:
     servicem8:
         source: ServiceM8 API
         sourceNamespace: service-m-8-api
-        sourceRevisionDigest: sha256:dd2458ae902ab26a4c9a0b44715ae27687830223aa5eff88cbfe21f0792ad4f9
-        sourceBlobDigest: sha256:d16681e0d5c8b82f3def8841894185de610153f4682ebf31b7aceda07ae8809c
+        sourceRevisionDigest: sha256:21fdbd17fee1814781e3942ff3392f6659c003db9834ca3e062fbf890e2e07f6
+        sourceBlobDigest: sha256:18e088aeddcea5b376ca258f4e32135888ebaba38fc324280318e3ee932ad7eb
         codeSamplesNamespace: service-m-8-api-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:6809644c067abfbb600916caa5770bb7c05bda9856d7522bdc6922ad7110051d
+        codeSamplesRevisionDigest: sha256:3f3d98a44c8e37163b9d9e5d237e3b440cb94f2baced2f7e132e6d094daa31d4
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
